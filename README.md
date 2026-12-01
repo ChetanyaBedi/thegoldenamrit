@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # The Golden Amrit — Premium Indian Kitchen Essentials
 
 A production-oriented D2C store for **The Golden Amrit**: hing (the flagship), spices and masalas,
@@ -336,3 +337,7 @@ simulated signatures and webhooks. Run one test-mode payment with your own keys 
 - **Login throttling is per server instance:** use edge rate limiting for stronger protection on
   serverless hosts.
 - **Policies, testimonials and the About story** are templates or placeholders.
+=======
+# thegoldenamrit
+Premium Indian kitchen-essentials store: hing, spices, oils &amp; gift combos. Built with Next.js 16, TypeScript, Tailwind &amp; PostgreSQL. Features a GSAP-animated hero, mega menu, variant-aware cart, coupons, Razorpay with server-verified payments, COD, and a role-based admin dashboard for products, orders, inventory &amp; content.
+>>>>>>> 44838ef2f6065a90b679d03b3ec0170f2bb3e24c
